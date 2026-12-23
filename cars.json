@@ -1170,7 +1170,7 @@
         "cyrillic_name": "Спайдер",
         "year_from": 1966,
         "year_to": 2010,
-        "class": "C",
+        "class": "S",
         "updated_at": "2025-07-26 16:51:00"
       },
       {
@@ -6492,6 +6492,16 @@
         "updated_at": "2025-07-26 16:51:00"
       },
       {
+        "id": "BYD_FANGCHENGBAO_SHARK",
+        "mark_id": "BYD",
+        "name": "FangChengBao Shark",
+        "cyrillic_name": "ФенгЧенгбао Шарк",
+        "year_from": 2026,
+        "year_to": 2026,
+        "class": "J",
+        "updated_at": "2026-12-15 01:03:24"
+      },
+      {
         "id": "BYD_FANGCHENGBAO_TITANIUM_3",
         "mark_id": "BYD",
         "name": "FangChengBao Titanium 3",
@@ -9036,6 +9046,16 @@
         "year_to": 2026,
         "class": "D",
         "updated_at": "2026-01-05 18:11:46"
+      },
+      {
+        "id": "CHERYEXEED_EX6",
+        "mark_id": "CHERYEXEED",
+        "name": "EX6",
+        "cyrillic_name": "ЕХ6",
+        "year_from": 2026,
+        "year_to": 2026,
+        "class": "D",
+        "updated_at": "2026-12-03 21:32:44"
       },
       {
         "id": "CHERYEXEED_EX7",
@@ -16066,7 +16086,7 @@
         "name": "600",
         "cyrillic_name": "600",
         "year_from": 2005,
-        "year_to": 2010,
+        "year_to": 2026,
         "class": "B",
         "updated_at": "2025-07-26 16:51:00"
       },
@@ -19228,6 +19248,16 @@
         "year_to": 2016,
         "class": "B",
         "updated_at": "2025-07-26 16:51:00"
+      },
+      {
+        "id": "GEELY_M9",
+        "mark_id": "GEELY",
+        "name": "M9",
+        "cyrillic_name": "М9",
+        "year_from": 2026,
+        "year_to": 2026,
+        "class": "F",
+        "updated_at": "2026-12-15 01:03:25"
       },
       {
         "id": "GEELY_MK",
@@ -26638,6 +26668,16 @@
         "updated_at": "2025-07-26 16:51:00"
       },
       {
+        "id": "KAIYI_KUNLUN",
+        "mark_id": "KAIYI",
+        "name": "Kunlun",
+        "cyrillic_name": "Кунлун",
+        "year_from": 2025,
+        "year_to": 2026,
+        "class": "D",
+        "updated_at": "2026-12-15 01:03:25"
+      },
+      {
         "id": "KAIYI_SHIYUE",
         "mark_id": "KAIYI",
         "name": "Shiyue",
@@ -28741,6 +28781,16 @@
         "year_to": 2026,
         "class": "M",
         "updated_at": "2026-05-20 19:45:14"
+      },
+      {
+        "id": "LEAPMOTOR_DX",
+        "mark_id": "LEAPMOTOR",
+        "name": "DX",
+        "cyrillic_name": "ДХ",
+        "year_from": 2026,
+        "year_to": 2026,
+        "class": "C",
+        "updated_at": "2026-12-03 21:32:45"
       },
       {
         "id": "LEAPMOTOR_S01",
@@ -33711,7 +33761,7 @@
         "cyrillic_name": "Эйт",
         "year_from": 1949,
         "year_to": 1951,
-        "class": null,
+        "class": "F",
         "updated_at": "2025-07-26 16:51:00"
       },
       {
@@ -33945,6 +33995,16 @@
         "year_to": 2026,
         "class": "D",
         "updated_at": "2026-06-30 12:39:52"
+      },
+      {
+        "id": "MG_07T",
+        "mark_id": "MG",
+        "name": "07T",
+        "cyrillic_name": "07Т",
+        "year_from": 2026,
+        "year_to": 2026,
+        "class": "D",
+        "updated_at": "2026-12-03 21:32:45"
       },
       {
         "id": "MG_3",
@@ -35506,6 +35566,16 @@
         "year_to": 2026,
         "class": "S",
         "updated_at": "2025-07-26 16:51:00"
+      },
+      {
+        "id": "MITSUOKA_LA1",
+        "mark_id": "MITSUOKA",
+        "name": "LA1",
+        "cyrillic_name": "ла 1",
+        "year_from": 2026,
+        "year_to": 2026,
+        "class": "S",
+        "updated_at": "2026-12-03 21:32:46"
       },
       {
         "id": "MITSUOKA_LE_SEYDE",
@@ -46901,6 +46971,16 @@
         "updated_at": "2025-07-26 16:51:01"
       },
       {
+        "id": "SWM_G01PRO",
+        "mark_id": "SWM",
+        "name": "G01 Pro",
+        "cyrillic_name": "г01про",
+        "year_from": 2025,
+        "year_to": 2026,
+        "class": "C",
+        "updated_at": "2026-12-03 21:32:47"
+      },
+      {
         "id": "SWM_G03F",
         "mark_id": "SWM",
         "name": "G03F",
@@ -54106,6 +54186,16 @@
         "updated_at": "2025-07-26 16:51:01"
       },
       {
+        "id": "WULING_YANGGUANG",
+        "mark_id": "WULING",
+        "name": "Yangguang",
+        "cyrillic_name": "Янгуан",
+        "year_from": 2024,
+        "year_to": 2026,
+        "class": "M",
+        "updated_at": "2026-12-03 21:32:47"
+      },
+      {
         "id": "WULING_ZHIGUAN_EV",
         "mark_id": "WULING",
         "name": "Zhiguan EV",
@@ -54551,6 +54641,16 @@
         "year_to": 2026,
         "class": "E",
         "updated_at": "2025-07-26 16:51:01"
+      },
+      {
+        "id": "YIPAI_EP7",
+        "mark_id": "YIPAI",
+        "name": "EP7",
+        "cyrillic_name": "ЕП7",
+        "year_from": 2026,
+        "year_to": 2026,
+        "class": "D",
+        "updated_at": "2026-12-19 18:38:57"
       },
       {
         "id": "YIPAI_M8",

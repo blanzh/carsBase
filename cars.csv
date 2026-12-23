@@ -100,7 +100,7 @@ ALFA_ROMEO,Alfa Romeo,Альфа Ромео,0,Италия,1927,2026,ALFA_ROMEO_
 ALFA_ROMEO,Alfa Romeo,Альфа Ромео,0,Италия,1927,2026,ALFA_ROMEO_MITO,MiTo,Мито,B,2008,2018
 ALFA_ROMEO,Alfa Romeo,Альфа Ромео,0,Италия,1927,2026,ALFA_ROMEO_MONTREAL,Montreal,Монреаль,S,1970,1979
 ALFA_ROMEO,Alfa Romeo,Альфа Ромео,0,Италия,1927,2026,ALFA_ROMEO_RZ,RZ,RZ,S,1992,1994
-ALFA_ROMEO,Alfa Romeo,Альфа Ромео,0,Италия,1927,2026,ALFA_ROMEO_SPIDER,Spider,Спайдер,C,1966,2010
+ALFA_ROMEO,Alfa Romeo,Альфа Ромео,0,Италия,1927,2026,ALFA_ROMEO_SPIDER,Spider,Спайдер,S,1966,2010
 ALFA_ROMEO,Alfa Romeo,Альфа Ромео,0,Италия,1927,2026,ALFA_ROMEO_SPRINT,Sprint,Спринт,C,1983,1989
 ALFA_ROMEO,Alfa Romeo,Альфа Ромео,0,Италия,1927,2026,ALFA_ROMEO_STELVIO,Stelvio,Стелвио,D,2016,2026
 ALFA_ROMEO,Alfa Romeo,Альфа Ромео,0,Италия,1927,2026,ALFA_ROMEO_SZ,SZ,SZ,S,1989,1991
@@ -573,6 +573,7 @@ BYD,BYD,БИД,0,Китай,2005,2026,BYD_F8,F8 (S8),Ф8,C,2009,2010
 BYD,BYD,БИД,0,Китай,2005,2026,BYD_FANGCHENGBAO_FORMULA_S,FangChengBao Formula S,ФенгЧенгбао Формула С,D,2026,2026
 BYD,BYD,БИД,0,Китай,2005,2026,BYD_FANGCHENGBAO_LEOPARD_5,FangChengBao Leopard 5,ФенгЧенгбао Леопард 5,E,2023,2026
 BYD,BYD,БИД,0,Китай,2005,2026,BYD_FANGCHENGBAO_LEOPARD_8,FangChengBao Leopard 8,ФенгЧенгбао Леопард 8,J,2024,2026
+BYD,BYD,БИД,0,Китай,2005,2026,BYD_FANGCHENGBAO_SHARK,FangChengBao Shark,ФенгЧенгбао Шарк,J,2026,2026
 BYD,BYD,БИД,0,Китай,2005,2026,BYD_FANGCHENGBAO_TITANIUM_3,FangChengBao Titanium 3,ФенгЧенгбао Титаниум 3,D,2024,2026
 BYD,BYD,БИД,0,Китай,2005,2026,BYD_FANGCHENGBAO_TITANIUM_7,FangChengBao Titanium 7,ФенгЧенгбао Титаниум 7,E,2025,2026
 BYD,BYD,БИД,0,Китай,2005,2026,BYD_FANGCHENGBAO_TITANIUM_9,Fangchengbao Titanium 9,ФенгЧенгбао Титаниум 9,F,2026,2026
@@ -812,6 +813,7 @@ CHERY,Chery,Чери,1,Китай,1999,2026,CHERY_VERY,Very (A13),Вери,B,201
 CHERY,Chery,Чери,1,Китай,1999,2026,CHERY_WINDCLOUD,Windcloud (A11),Виндклауд,C,1999,2006
 CHERYEXEED,Exeed,Эксид,0,Китай,2019,2026,CHERYEXEED_ES,Sterra ES,Стерра ЕС,E,2023,2026
 CHERYEXEED,Exeed,Эксид,0,Китай,2019,2026,CHERYEXEED_ET5,ET5,ЕТ5,D,2025,2026
+CHERYEXEED,Exeed,Эксид,0,Китай,2019,2026,CHERYEXEED_EX6,EX6,ЕХ6,D,2026,2026
 CHERYEXEED,Exeed,Эксид,0,Китай,2019,2026,CHERYEXEED_EX7,EX7,ЕХ7,D,2026,2026
 CHERYEXEED,Exeed,Эксид,0,Китай,2019,2026,CHERYEXEED_EXLANTIX_ES,Exlantix ES,Экслантикс ЕС,E,2024,2026
 CHERYEXEED,Exeed,Эксид,0,Китай,2019,2026,CHERYEXEED_EXLANTIX_ET,Exlantix ET,Экслантикс ЕТ,E,2025,2026
@@ -1448,7 +1450,7 @@ FIAT,Fiat,Фиат,0,Италия,1932,2026,FIAT_500,500,500,A,1936,2026
 FIAT,Fiat,Фиат,0,Италия,1932,2026,FIAT_500L,500L,500Л,M,2012,2022
 FIAT,Fiat,Фиат,0,Италия,1932,2026,FIAT_500X,500X,500Х,B,2014,2023
 FIAT,Fiat,Фиат,0,Италия,1932,2026,FIAT_508,508,508,,1932,1939
-FIAT,Fiat,Фиат,0,Италия,1932,2026,FIAT_600,600,600,B,2005,2010
+FIAT,Fiat,Фиат,0,Италия,1932,2026,FIAT_600,600,600,B,2005,2026
 FIAT,Fiat,Фиат,0,Италия,1932,2026,FIAT_600E,600e,600е,B,2023,2026
 FIAT,Fiat,Фиат,0,Италия,1932,2026,FIAT_850,850,850,B,1964,1971
 FIAT,Fiat,Фиат,0,Италия,1932,2026,FIAT_900T,900T,900т,M,1976,1985
@@ -1748,6 +1750,7 @@ GEELY,Geely,Джили,1,Китай,1998,2026,GEELY_JIAJI,Jiaji,Джиаджи,M
 GEELY,Geely,Джили,1,Китай,1998,2026,GEELY_KANDI_EX3,Kandi EX3,Канди ЕИкс3,B,2018,2018
 GEELY,Geely,Джили,1,Китай,1998,2026,GEELY_LC,LC (Panda),LC,A,2008,2016
 GEELY,Geely,Джили,1,Китай,1998,2026,GEELY_LC_CROSS,LC (Panda) Cross,LC Кросс,B,2008,2016
+GEELY,Geely,Джили,1,Китай,1998,2026,GEELY_M9,M9,М9,F,2026,2026
 GEELY,Geely,Джили,1,Китай,1998,2026,GEELY_MK,MK,МК,C,2006,2015
 GEELY,Geely,Джили,1,Китай,1998,2026,GEELY_MK_CROSS,MK Cross,МК Кросс,B,2010,2016
 GEELY,Geely,Джили,1,Китай,1998,2026,GEELY_MONJARO,Monjaro,Монжаро,D,2021,2026
@@ -2403,6 +2406,7 @@ JMEV,JMEV,Джмев,0,Китай,2022,2026,JMEV_EV3,EV3,EB3,A,2023,2026
 JMEV,JMEV,Джмев,0,Китай,2022,2026,JMEV_GSE_YI,GSE (Yi),Гсе (Йи),D,2022,2026
 JONWAY,Jonway,Джонвэй,0,Китай,2005,2015,JONWAY_UFO_A380,UFO A380,Уфо а380,C,2005,2015
 KAIYI,Kaiyi,Каи,0,Китай,2020,2026,KAIYI_E5,E5,е5,C,2021,2026
+KAIYI,Kaiyi,Каи,0,Китай,2020,2026,KAIYI_KUNLUN,Kunlun,Кунлун,D,2025,2026
 KAIYI,Kaiyi,Каи,0,Китай,2020,2026,KAIYI_SHIYUE,Shiyue,Кхия,A,2023,2026
 KAIYI,Kaiyi,Каи,0,Китай,2020,2026,KAIYI_X3,X3,Икс3,B,2020,2026
 KAIYI,Kaiyi,Каи,0,Китай,2020,2026,KAIYI_X3_PRO,X3 Pro,Икс3 Про,C,2022,2026
@@ -2594,6 +2598,7 @@ LEAPMOTOR,Leapmotor,Липмотор,0,Китай,2019,2026,LEAPMOTOR_C11,C11,С
 LEAPMOTOR,Leapmotor,Липмотор,0,Китай,2019,2026,LEAPMOTOR_C16,C16,Си16,F,2024,2026
 LEAPMOTOR,Leapmotor,Липмотор,0,Китай,2019,2026,LEAPMOTOR_D19,D19,Д19,F,2026,2026
 LEAPMOTOR,Leapmotor,Липмотор,0,Китай,2019,2026,LEAPMOTOR_D99,D99,Д99,M,2026,2026
+LEAPMOTOR,Leapmotor,Липмотор,0,Китай,2019,2026,LEAPMOTOR_DX,DX,ДХ,C,2026,2026
 LEAPMOTOR,Leapmotor,Липмотор,0,Китай,2019,2026,LEAPMOTOR_S01,S01,С01,S,2019,2021
 LEAPMOTOR,Leapmotor,Липмотор,0,Китай,2019,2026,LEAPMOTOR_T03,T03,Т03,B,2020,2026
 LETIN,Letin,Летин,0,Китай,2020,2026,LETIN_MENGO,Mengo,Менго,A,2020,2023
@@ -3046,7 +3051,7 @@ MERCURY,Mercury,Меркури,0,США,1949,2011,MERCURY_CAPRI,Capri,Капри
 MERCURY,Mercury,Меркури,0,США,1949,2011,MERCURY_COLONY_PARK,Colony Park,Колони Парк,F,1969,1978
 MERCURY,Mercury,Меркури,0,США,1949,2011,MERCURY_COUGAR,Cougar,Когуар,D,1977,2002
 MERCURY,Mercury,Меркури,0,США,1949,2011,MERCURY_CYCLONE,Cyclone,Циклон,S,1968,1971
-MERCURY,Mercury,Меркури,0,США,1949,2011,MERCURY_EIGHT,Eight,Эйт,,1949,1951
+MERCURY,Mercury,Меркури,0,США,1949,2011,MERCURY_EIGHT,Eight,Эйт,F,1949,1951
 MERCURY,Mercury,Меркури,0,США,1949,2011,MERCURY_GRAND_MARQUIS,Grand Marquis,Гранд Маркиз,F,1983,2011
 MERCURY,Mercury,Меркури,0,США,1949,2011,MERCURY_MARAUDER,Marauder,Марадер,E,2002,2004
 MERCURY,Mercury,Меркури,0,США,1949,2011,MERCURY_MARINER,Mariner,Маринер,C,2004,2010
@@ -3065,6 +3070,7 @@ MESSERSCHMITT,Messerschmitt,Мессершмитт,0,Германия,1952,1964,
 METROCAB,Metrocab,Метрокэб,0,Великобритания,1987,2006,METROCAB_METROCAB_1,Metrocab I,Метрокаб 1,E,1987,2000
 METROCAB,Metrocab,Метрокэб,0,Великобритания,1987,2006,METROCAB_METROCAB_II_TTT,Metrocab II (TTT),Метрокаб 2,E,2001,2006
 MG,MG,Эм-Джи,0,Великобритания,1950,2026,MG_07,07,07,D,2026,2026
+MG,MG,Эм-Джи,0,Великобритания,1950,2026,MG_07T,07T,07Т,D,2026,2026
 MG,MG,Эм-Джи,0,Великобритания,1950,2026,MG_3,3,3,B,2011,2026
 MG,MG,Эм-Джи,0,Великобритания,1950,2026,MG_350,350,350,C,2010,2015
 MG,MG,Эм-Джи,0,Великобритания,1950,2026,MG_4X,4X,4Х,C,2026,2026
@@ -3212,6 +3218,7 @@ MITSUOKA,Mitsuoka,Мицуока,0,Япония,1987,2026,MITSUOKA_BUDDY,Buddy,�
 MITSUOKA,Mitsuoka,Мицуока,0,Япония,1987,2026,MITSUOKA_GALUE,Galue,Галю,E,1998,2020
 MITSUOKA,Mitsuoka,Мицуока,0,Япония,1987,2026,MITSUOKA_GALUE_204,Galue 204,Галю 204,D,2008,2014
 MITSUOKA,Mitsuoka,Мицуока,0,Япония,1987,2026,MITSUOKA_HIMIKO,Himiko,Химико,S,2008,2026
+MITSUOKA,Mitsuoka,Мицуока,0,Япония,1987,2026,MITSUOKA_LA1,LA1,ла 1,S,2026,2026
 MITSUOKA,Mitsuoka,Мицуока,0,Япония,1987,2026,MITSUOKA_LE_SEYDE,Le-Seyde,Ле-Сейд,F,1990,2004
 MITSUOKA,Mitsuoka,Мицуока,0,Япония,1987,2026,MITSUOKA_LIKE,Like,лайк,A,2010,2012
 MITSUOKA,Mitsuoka,Мицуока,0,Япония,1987,2026,MITSUOKA_M55,M55,М55,D,2024,2026
@@ -4220,6 +4227,7 @@ SUZUKI,Suzuki,Сузуки,1,Япония,1970,2026,SUZUKI_XL_7,XL7,XL7,E,1998,2
 SUZUKI,Suzuki,Сузуки,1,Япония,1970,2026,SUZUKI_X_90,X-90,X-90,A,1995,2000
 SWM,SWM,СВМ,0,Китай,2016,2026,SWM_G01,G01,Г01,C,2018,2026
 SWM,SWM,СВМ,0,Китай,2016,2026,SWM_G01F,G01F,Г01Ф,C,2018,2026
+SWM,SWM,СВМ,0,Китай,2016,2026,SWM_G01PRO,G01 Pro,г01про,C,2025,2026
 SWM,SWM,СВМ,0,Китай,2016,2026,SWM_G03F,G03F,Г03Ф,C,2024,2026
 SWM,SWM,СВМ,0,Китай,2016,2026,SWM_G05,G05,Г05,C,2019,2021
 SWM,SWM,СВМ,0,Китай,2016,2026,SWM_G05PRO,G05 Pro,г05про,C,2021,2026
@@ -4882,6 +4890,7 @@ WULING,Wuling,Вулинг,0,Китай,2012,2026,WULING_STAR_ASTA,Star Asta,С�
 WULING,Wuling,Вулинг,0,Китай,2012,2026,WULING_SUNSHINE,Sunshine,Саншайн,M,2012,2022
 WULING,Wuling,Вулинг,0,Китай,2012,2026,WULING_VICTORY,Victory,Виктори,M,2020,2026
 WULING,Wuling,Вулинг,0,Китай,2012,2026,WULING_XINGCHI,Xingchi,Синчи,C,2022,2026
+WULING,Wuling,Вулинг,0,Китай,2012,2026,WULING_YANGGUANG,Yangguang,Янгуан,M,2024,2026
 WULING,Wuling,Вулинг,0,Китай,2012,2026,WULING_ZHIGUAN_EV,Zhiguan EV,Жигуан ЕВ,M,2025,2026
 W_MOTORS,W Motors,дабл-ю моторс,0,Объединённые Арабские Эмираты,2013,2026,W_MOTORS_FENYR_SUPERSPORT,Fenyr Supersport,Фенир Суперспорт,S,2015,2026
 W_MOTORS,W Motors,дабл-ю моторс,0,Объединённые Арабские Эмираты,2013,2026,W_MOTORS_LYKAN_HYPERSPORT,Lykan Hypersport,Ликан Гиперспорт,S,2013,2017
@@ -4915,6 +4924,7 @@ YEMA,Yema,Йема,0,Китай,2015,2023,YEMA_SPICA,Spica,Спика,M,2015,202
 YEMA,Yema,Йема,0,Китай,2015,2023,YEMA_T70,T70,Т70,C,2015,2020
 YIPAI,Yipai,Ипай,0,Китай,2024,2026,YIPAI_007,007,007,D,2024,2026
 YIPAI,Yipai,Ипай,0,Китай,2024,2026,YIPAI_008,008,008,E,2024,2026
+YIPAI,Yipai,Ипай,0,Китай,2024,2026,YIPAI_EP7,EP7,ЕП7,D,2026,2026
 YIPAI,Yipai,Ипай,0,Китай,2024,2026,YIPAI_M8,M8,М8,E,2026,2026
 YIPAI,Yipai,Ипай,0,Китай,2024,2026,YIPAI_NAMMI_01,Nammi 01,Намми 01,B,2025,2026
 YIPAI,Yipai,Ипай,0,Китай,2024,2026,YIPAI_NAMMI_06,Nammi 06,Намми 06,B,2025,2026
