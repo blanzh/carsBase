@@ -1,5 +1,8 @@
-# https://cars-base.ru
-# Бесплатная база данных автомобилей в JSON, CSV формате
+# Cars Base — бесплатная база марок и моделей автомобилей (JSON, CSV)
+
+[Сайт Cars Base](https://cars-base.ru/?utm_source=github&utm_medium=referral&utm_campaign=readme) · [Демо с характеристиками](https://cars-base.ru/?utm_source=github&utm_medium=referral&utm_campaign=readme#demo) · [Тарифы](https://cars-base.ru/?utm_source=github&utm_medium=referral&utm_campaign=readme#plans) · [Документация REST API](https://cars-base.ru/api2?utm_source=github&utm_medium=referral&utm_campaign=readme)
+
+В этом репозитории — бесплатный справочник марок и моделей легковых автомобилей без технических характеристик.
 **cars.json** - база данных марок и моделей легковых автомобилей  
 **cars.csv** - версия в формате таблицы 
 
@@ -20,7 +23,7 @@
 
 API ручка для получения всех марок и моделей автомобилей без характеристик:  
 https://api.cars-base.ru/full  
-Остальные ручки в [документации](https://cars-base.ru/api2)
+Остальные маршруты описаны в [документации REST API](https://cars-base.ru/api2?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 _База обновляется!_
 ## База 1. Расширенная база легковых автомобилей CSV, XLSX, MySQL, JSON
@@ -33,9 +36,13 @@ _База обновляется!_
 - Год окончания производства
 - Тип кузова
 
-еще 50 характеристик и 158 опций (если есть комплектация)
+Технические характеристики, опции, логотипы и (в полном тарифе) фотографии автомобилей. Доступны JSON, CSV, XLSX, MySQL, PostgreSQL и REST API.
 
-Все подробности: **https://cars-base.ru**
+- [База для CRM и автосервисов](https://cars-base.ru/baza-avtomobiley-dlya-crm?utm_source=github&utm_medium=referral&utm_campaign=readme)
+- [Примеры Excel, CSV и JSON](https://cars-base.ru/baza-avtomobiley-excel?utm_source=github&utm_medium=referral&utm_campaign=readme)
+- [История обновлений](https://cars-base.ru/?utm_source=github&utm_medium=referral&utm_campaign=readme#catalog-history)
+
+Подробнее об использовании, продлении и ограничениях: [частые вопросы](https://cars-base.ru/?utm_source=github&utm_medium=referral&utm_campaign=readme#faq).
 
 ## База 2. Расширенная база CSV, JSON коммерческого транспорта и мототехники
 **!!!ТОЛЬКО!!!** **Марка и Модель** без характеристик  
