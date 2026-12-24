@@ -46,7 +46,7 @@ _База обновляется!_
 
 ## MCP для ИИ-агентов
 
-[Установка Cars Base MCP](mcp/README.md) для Codex, Claude Code и других MCP-клиентов. Демо работает без покупки ключа; для полной базы действует обычный API-ключ.
+[Страница Cars Base MCP](https://cars-base.ru/mcp?utm_source=github&utm_medium=referral&utm_campaign=mcp) · [Установка Cars Base MCP](mcp/README.md) для Codex, Claude Code и других MCP-клиентов. Демо работает без покупки ключа; для полной базы действует обычный API-ключ.
 
 ## База 2. Расширенная база CSV, JSON коммерческого транспорта и мототехники
 **!!!ТОЛЬКО!!!** **Марка и Модель** без характеристик  

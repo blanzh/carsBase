@@ -2,6 +2,8 @@
 
 Read-only MCP server for the [Cars Base REST API](https://cars-base.ru/api2). Connect car catalog data to Codex, Claude Code, Cursor and other MCP clients.
 
+[Описание и инструкция на сайте](https://cars-base.ru/mcp?utm_source=github&utm_medium=referral&utm_campaign=mcp)
+
 ## Установка
 
 Требуется Node.js 22 или новее (с npm). Сервер запускается локально через stdio; открывать порты или настраивать отдельный сервер не нужно.
